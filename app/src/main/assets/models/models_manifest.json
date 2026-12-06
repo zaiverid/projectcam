@@ -1,0 +1,37 @@
+{
+  "total_budget_mb": 180,
+  "quantization": "INT8 / FP16",
+  "offline_first": true,
+  "models": [
+    {
+      "file": "realesrgan_lite_int8.tflite",
+      "purpose": "2x/4x Super Resolution upscaling",
+      "approx_size_mb": 42,
+      "input_shape": [1, 128, 128, 3]
+    },
+    {
+      "file": "nafnet_denoise_int8.tflite",
+      "purpose": "Low-light & high-ISO computational denoising",
+      "approx_size_mb": 34,
+      "input_shape": [1, 128, 128, 3]
+    },
+    {
+      "file": "hdrnet_tone_int8.tflite",
+      "purpose": "Local tone mapping & dynamic range recovery",
+      "approx_size_mb": 18,
+      "input_shape": [1, 128, 128, 3]
+    },
+    {
+      "file": "efficientdet_lite0.tflite",
+      "purpose": "Offline object & scene recognition",
+      "approx_size_mb": 16,
+      "input_shape": [1, 320, 320, 3]
+    },
+    {
+      "file": "blazeface_short_range.tflite",
+      "purpose": "Fast portrait face bounding detection",
+      "approx_size_mb": 4,
+      "input_shape": [1, 128, 128, 3]
+    }
+  ]
+}

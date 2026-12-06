@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootSettingsLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/cam_black"
+    android:orientation="vertical">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/cam_surface"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="8dp">
+
+        <ImageButton
+            android:id="@+id/btnSettingsBack"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/cd_back"
+            android:padding="12dp"
+            android:src="@drawable/ic_arrow_back" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingStart="8dp"
+            android:text="@string/settings_title"
+            android:textColor="@color/cam_white"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Device Profiler Status -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PROFIL PERANGKAT (HP KENTANG OPTIMIZER)"
+                android:textColor="@color/cam_accent_amber"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvDeviceProfile"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:background="@color/cam_surface_elevated"
+                android:padding="12dp"
+                android:textColor="@color/cam_text_secondary"
+                android:textSize="12sp" />
+
+            <!-- AI & Computational Photography Switches -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="AI &amp; COMPUTATIONAL PHOTOGRAPHY (OFFLINE)"
+                android:textColor="@color/cam_accent_amber"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/swAiMaster"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="AI Enhancement Utama (Matikan untuk RAW polos)"
+                android:textColor="@color/cam_white" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/swAiDenoise"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="AI Denoise (NAFNet / Bilateral)"
+                android:textColor="@color/cam_white" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/swAiUpscale"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="AI Upscale 2x/4x (Real-ESRGAN Lite)"
+                android:textColor="@color/cam_white" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/swAiHdr"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="AI HDR Bracketing (-2 / 0 / +2 EV)"
+                android:textColor="@color/cam_white" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/swAiColor"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="AI Sharpen &amp; Color Grading"
+                android:textColor="@color/cam_white" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/swAutoScene"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Deteksi Objek &amp; Auto Mode (Wajah, Bulan, Dokumen)"
+                android:textColor="@color/cam_white" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/swLowEndFallback"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Auto-Fallback di HP Kentang (hemat RAM &lt;= 3GB)"
+                android:textColor="@color/cam_white" />
+
+            <!-- Camera & Video Options -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="KAMERA, VIDEO &amp; PENYIMPANAN"
+                android:textColor="@color/cam_accent_amber"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/swSaveOriginal"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Simpan foto asli untuk perbandingan (A/B)"
+                android:textColor="@color/cam_white" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/swPrefer4k"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Video 4K UHD (jika didukung hardware)"
+                android:textColor="@color/cam_white" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/swEis"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Electronic Image Stabilization (EIS)"
+                android:textColor="@color/cam_white" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/swLevel"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Indikator Horizon Level"
+                android:textColor="@color/cam_white" />
+
+            <androidx.appcompat.widget.SwitchCompat
+                android:id="@+id/swGeotag"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:text="Geotag Lokasi EXIF (Opsional)"
+                android:textColor="@color/cam_white" />
+
+            <!-- About & Disclaimer -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="TENTANG PROJECT CAM"
+                android:textColor="@color/cam_accent_amber"
+                android:textSize="11sp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:background="@color/cam_surface_elevated"
+                android:orientation="vertical"
+                android:padding="12dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Project Cam v1.0 Beta"
+                    android:textColor="@color/cam_white"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="@string/app_tagline"
+                    android:textColor="@color/cam_text_secondary"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/tvLinkWebsite"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/settings_about_download"
+                    android:textColor="@color/cam_accent_cyan"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/tvLinkTelegram"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="@string/settings_about_feedback"
+                    android:textColor="@color/cam_accent_cyan"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:text="@string/settings_disclaimer"
+                    android:textColor="@color/cam_text_muted"
+                    android:textSize="11sp" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

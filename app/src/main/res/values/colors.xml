@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Pure Dark Camera Palette (High Contrast under Sunlight) -->
+    <color name="cam_black">#FF000000</color>
+    <color name="cam_surface">#FF0D0E11</color>
+    <color name="cam_surface_elevated">#FF181A20</color>
+    <color name="cam_surface_card">#FF1F2229</color>
+    <color name="cam_border">#FF2C303A</color>
+
+    <color name="cam_white">#FFFFFFFF</color>
+    <color name="cam_text_secondary">#FFB0B5C0</color>
+    <color name="cam_text_muted">#FF767C89</color>
+
+    <!-- Functional Accents (Minimal Native Camera Style) -->
+    <color name="cam_accent_amber">#FFFFC107</color>
+    <color name="cam_accent_cyan">#FF22D3EE</color>
+    <color name="cam_accent_green">#FF22C55E</color>
+    <color name="cam_accent_red">#FFEF4444</color>
+    <color name="cam_scrim">#99000000</color>
+</resources>

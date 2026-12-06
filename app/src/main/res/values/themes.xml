@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ProjectCam" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/cam_white</item>
+        <item name="colorOnPrimary">@color/cam_black</item>
+        <item name="colorSecondary">@color/cam_accent_amber</item>
+        <item name="colorOnSecondary">@color/cam_black</item>
+        <item name="android:colorBackground">@color/cam_black</item>
+        <item name="colorSurface">@color/cam_surface</item>
+        <item name="colorOnSurface">@color/cam_white</item>
+        <item name="android:statusBarColor">@color/cam_black</item>
+        <item name="android:navigationBarColor">@color/cam_black</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <style name="Theme.ProjectCam.Camera" parent="Theme.ProjectCam">
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowBackground">@color/cam_black</item>
+    </style>
+</resources>

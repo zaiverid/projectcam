@@ -1,0 +1,6 @@
+{
+  "name": "Project Cam",
+  "description": "Kamera HD computational photography offline untuk semua HP termasuk HP kentang: multi-frame stacking, AI denoise & upscale TFLite, Night Mode, Moon Mode dengan deteksi bulan & tripod, Pro manual, dan scene detection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

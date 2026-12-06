@@ -1,0 +1,50 @@
+<resources>
+    <string name="app_name">Project Cam</string>
+    <string name="app_tagline">Kamera HD untuk semua HP. Termasuk HP kentang.</string>
+    <string name="app_version_label">v1.0 Beta</string>
+
+    <!-- Camera Modes -->
+    <string name="mode_auto">AUTO</string>
+    <string name="mode_night">MALAM</string>
+    <string name="mode_moon">BULAN</string>
+    <string name="mode_portrait">POTRET</string>
+    <string name="mode_pro">PRO</string>
+    <string name="mode_macro">MAKRO</string>
+    <string name="mode_panorama">PANO</string>
+    <string name="mode_video">VIDEO</string>
+    <string name="mode_slowmo">SLOW-MO</string>
+    <string name="mode_timelapse">TIMELAPSE</string>
+
+    <!-- Honest Zoom & Moon Labels -->
+    <string name="zoom_honest_label">Digital Zoom + AI Enhancement</string>
+    <string name="moon_honest_banner">Moon Mode — hasil terbaik di tripod, kamera HP tidak bisa zoom optik 30x seperti iPhone Pro</string>
+    <string name="moon_tripod_ready">Tripod stabil terdeteksi — siap stack 50 frame</string>
+    <string name="moon_tripod_warning">HP goyang — pasang di tripod untuk hasil bulan tajam</string>
+    <string name="moon_detected_badge">BULAN TERDETEKSI</string>
+
+    <!-- Controls & Content Descriptions -->
+    <string name="cd_shutter">Tombol rana kamera</string>
+    <string name="cd_switch_camera">Ganti kamera depan atau belakang</string>
+    <string name="cd_gallery">Buka galeri Project Cam</string>
+    <string name="cd_settings">Pengaturan Project Cam</string>
+    <string name="cd_flash">Atur lampu kilat</string>
+    <string name="cd_timer">Atur pengatur waktu</string>
+    <string name="cd_grid">Tampilkan garis bantu 3x3</string>
+    <string name="cd_aspect">Ubah rasio foto</string>
+    <string name="cd_ai_toggle">Aktifkan atau matikan AI Enhancement</string>
+    <string name="cd_back">Kembali</string>
+
+    <!-- Permissions -->
+    <string name="perm_camera_title">Izin Kamera Diperlukan</string>
+    <string name="perm_camera_rationale">Project Cam membutuhkan akses kamera untuk menampilkan pratinjau dan memproses foto HD offline.</string>
+    <string name="perm_grant_button">Izinkan Kamera</string>
+
+    <!-- Gallery & Settings -->
+    <string name="gallery_title">Galeri Project Cam</string>
+    <string name="gallery_empty">Belum ada foto. Ambil foto pertama Anda atau pilih foto untuk AI Enhance.</string>
+    <string name="gallery_pick_enhance">Enhance Foto Galeri</string>
+    <string name="settings_title">Pengaturan</string>
+    <string name="settings_about_download">Download: https://projectcam.web.id</string>
+    <string name="settings_about_feedback">Feedback: Telegram @zaiverid</string>
+    <string name="settings_disclaimer">Catatan: AI Enhancement dapat melakukan over-process pada kondisi tertentu. Selalu bandingkan dengan foto asli.</string>
+</resources>
