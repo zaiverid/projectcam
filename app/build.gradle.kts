@@ -9,11 +9,11 @@ plugins {
 }
 
 android {
-  namespace = "com.example"
+  namespace = "com.project.cam"
   compileSdk { version = release(36) { minorApiLevel = 1 } }
 
   defaultConfig {
-    applicationId = "com.aistudio.projectcam.krmqzp"
+    applicationId = "com.project.cam"
     minSdk = 24
     targetSdk = 36
     versionCode = 1

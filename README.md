@@ -103,13 +103,14 @@ Unduh build APK resmi terbaru melalui situs:
 app/src/main/
 ├── assets/models/
 │   └── models_manifest.json
-├── java/com/example/
+├── java/com/project/cam/
 │   ├── ai/
 │   │   ├── AiEnhancer.kt
 │   │   ├── DeviceCapabilityProfiler.kt
 │   │   ├── MoonModeHandler.kt
 │   │   └── ObjectDetector.kt
 │   ├── camera/
+│   │   ├── Camera2RawHelper.kt
 │   │   └── CameraController.kt
 │   ├── processing/
 │   │   ├── ComputationalPipeline.kt

@@ -18,9 +18,11 @@
     <!-- Honest Zoom & Moon Labels -->
     <string name="zoom_honest_label">Digital Zoom + AI Enhancement</string>
     <string name="moon_honest_banner">Moon Mode — hasil terbaik di tripod, kamera HP tidak bisa zoom optik 30x seperti iPhone Pro</string>
-    <string name="moon_tripod_ready">Tripod stabil terdeteksi — siap stack 50 frame</string>
+    <string name="moon_tripod_ready">Tripod stabil terdeteksi — siap stack hingga 50 frame</string>
     <string name="moon_tripod_warning">HP goyang — pasang di tripod untuk hasil bulan tajam</string>
     <string name="moon_detected_badge">BULAN TERDETEKSI</string>
+    <string name="cd_share">Bagikan foto</string>
+    <string name="cd_delete">Hapus foto</string>
 
     <!-- Controls & Content Descriptions -->
     <string name="cd_shutter">Tombol rana kamera</string>
